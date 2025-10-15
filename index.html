@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jodo da Memoria</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asimovian&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Main -->
+
+    <main>
+        <div class="Carregamento">
+            <img src="assets/CartaAries.png" />
+            <img src="assets/CartaAquario.png" />
+            <img src="assets/CartaPeixes.png" />
+            <img src="assets/CartaCapricornio.png" />
+            <img src="assets/CartaTouro.png" />
+            <img src="assets/CartaGemeos.png" />
+            <img src="assets/CartaCancer.png" />
+            <img src="assets/CartaLeao.png" />
+            <img src="assets/CartaVirgem.png" />
+            <img src="assets/CartaLibra.png" />
+            <img src="assets/CartaEscorpiao.png" />
+            <img src="assets/CartaSagitario.png" />
+        </div>
+        <div class="container-tabuleiro">
+            <div class="menu">
+                <button class="botao-menu" id="botao-normal">4 pares</button>
+                <button class="botao-menu" id="botao-intermediario">8 pares</button>
+                <button class="botao-menu" id="botao-dificil">12 pares</button>
+            </div>
+            <div class="container-pontuacoes">
+            <div class="container-score">
+                <h2>Score: <span id="pontuacao">0</span></h2>
+            </div>
+            <div class="container-score">
+                <h2>Maior Score: <span id="maiorPontuacao">0</span></h2>
+            </div>
+            </div>
+            <div class="container-borda">
+                <div class="container-div-borda"></div>
+                <div class="container-div-imagem"><img src="assets/claymBorda.png" alt="Espada" /></div>
+            </div>
+            <div class="container-cartas" draggable="false">
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-navegador">
+                <div class="container-link-footer"><a href="https://github.com/FernandoArtur" target="_blank"><i class="fa-brands fa-github"></i></a></div>
+                <div class="container-link-footer"><a href="https://www.linkedin.com/in/fernandonepomuceno/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div>
+                <div class="container-link-footer"><a href="https://www.behance.net/fernandnepomuc2" target="_blank"><i class="fa-brands fa-behance"></i></a></div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
